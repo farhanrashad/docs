@@ -219,9 +219,3 @@ Dynexcel provides 90 days of free bug-fix support, free installation assistance 
 - WhatsApp: **+92 300 0049390**
 - Helpdesk portal: **dynexcel.com/helpdesk/customer-care-1**
 - YouTube: **@dynexcel**
-
-![Gate Pass icon as installed in Odoo](pathname:///odoo/20/gatepass/screenshots/icon.png)
-
-![Banner (static)](pathname:///odoo/20/gatepass/screenshots/banner.png)
-
-![Dynexcel logo](pathname:///odoo/20/gatepass/screenshots/dynexcel_logo.png)

@@ -16,8 +16,6 @@ Apollo Connector links your Odoo CRM with your Apollo.io account so your sales t
 
 Module: `de_apollo_connector` · Odoo version: **20**
 
-![Apollo logo](pathname:///odoo/20/apollo_connector/screenshots/apollo_logo.png)
-
 ## Key features
 
 - **Connect one or more Apollo accounts** — each connection is a separate "instance" with its own API key, its own lists, and its own default salesperson and team.
@@ -156,37 +154,9 @@ Go to **CRM ‣ Configuration ‣ Apollo ‣ Sync Logs** for a full audit trail.
 - **Nothing imports** — make sure the instance is in *Active* state and that you fetched lists first.
 - Enrichment consumes Apollo credits; keep **Auto Enrich on Import** off unless you want every imported record enriched.
 
-## About the app store page graphics
-
-The images below ship with the module's store listing and are reproduced here for completeness.
-
-![Recommended app badge](pathname:///odoo/20/apollo_connector/screenshots/recommended_app.png)
-
-![Recommended badge](pathname:///odoo/20/apollo_connector/screenshots/recommended.png)
-
-![Suggested products](pathname:///odoo/20/apollo_connector/screenshots/suggested_products.png)
-
-![Odoo versions promotion](pathname:///odoo/20/apollo_connector/screenshots/odoo_versions_promotion.png)
-
-![Helpdesk app demo](pathname:///odoo/20/apollo_connector/screenshots/helpdesk.gif)
-
-![Report Builder app demo](pathname:///odoo/20/apollo_connector/screenshots/report_builder.gif)
-
-![Subscription service demo](pathname:///odoo/20/apollo_connector/screenshots/subscription.gif)
-
-![Pointer graphic](pathname:///odoo/20/apollo_connector/screenshots/pointer.png)
-
 ## Support
 
 Dynexcel provides 90 days of free support with this module.
 
-![Dynexcel logo](pathname:///odoo/20/apollo_connector/screenshots/dynexcel-logo.png)
-
-![Support icon](pathname:///odoo/20/apollo_connector/screenshots/support-icon.png)
-
-- Email: **info@dynexcel.com** — scan to email directly:
-  ![Email QR code](pathname:///odoo/20/apollo_connector/screenshots/email-qr-code.png)
-- WhatsApp: **+92 300 0049390** — scan to chat:
-  ![WhatsApp QR code](pathname:///odoo/20/apollo_connector/screenshots/whatsapp-qr-code.png)
-- App icon as installed in Odoo:
-  ![Apollo Connector icon](pathname:///odoo/20/apollo_connector/screenshots/icon.png)
+- Email: **info@dynexcel.com**
+- WhatsApp: **+92 300 0049390**

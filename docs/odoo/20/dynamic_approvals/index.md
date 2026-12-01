@@ -147,9 +147,3 @@ Dynexcel provides 90 days of free bug-fix support, free installation assistance 
 - WhatsApp: **+92 300 0049390**
 - Helpdesk portal: **dynexcel.com/helpdesk/customer-care-1**
 - YouTube: **@dynexcel**
-
-![Dynamic Approvals icon as installed in Odoo](pathname:///odoo/20/dynamic_approvals/screenshots/icon.png)
-
-![Banner (static)](pathname:///odoo/20/dynamic_approvals/screenshots/banner.png)
-
-![Dynexcel logo](pathname:///odoo/20/dynamic_approvals/screenshots/dynexcel_logo_white.png)

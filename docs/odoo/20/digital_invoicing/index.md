@@ -16,8 +16,6 @@ This module connects Odoo Accounting with the FBR's IRIS Digital Invoicing syste
 
 Module: `de_digital_invoicing` · Odoo version: **20**
 
-![FBR logo](pathname:///odoo/20/digital_invoicing/screenshots/fbr-logo.png)
-
 ## Key features
 
 - **Automatic invoice submission to FBR IRIS** when an invoice or bill is posted (in production mode).
@@ -64,10 +62,6 @@ Open **Accounting ‣ Settings** and scroll to the **Digital Invoicing** block:
 7. Set the **HS/UOM Sales Annexure ID** used when looking up units of measure (default is FBR's standard sales-tax annexure).
 8. Select your company's **Business Activity** scenarios so the sandbox test list matches what you actually do.
 9. Optionally enable **FBR API logs** and a retention window in days.
-
-![FBR digital invoicing logo used on reports](pathname:///odoo/20/digital_invoicing/screenshots/fbr_di_invoice_logo.png)
-
-*The digital-invoicing logo that prints beside the QR code on submitted invoices.*
 
 ## Importing FBR master data
 
@@ -148,21 +142,9 @@ On any submitted invoice, a smart button shows the number of FBR log entries. Ma
 - **Nothing submits automatically** — auto-post only runs in production mode with the toggle enabled; in sandbox use **Submit Scenario**.
 - **QR code not printing** — the QR appears only after a successful FBR submission, not on plain drafts.
 
-## About the app store page graphics
-
-The module ships these store-listing images with the Odoo 20 build; the detailed configuration screenshots shown on the store page belong to the Odoo 18 release of this module.
-
-![App logo](pathname:///odoo/20/digital_invoicing/screenshots/di_logo.png)
-
 ## Support
 
 Dynexcel provides 90 days of free support with this module.
 
-![Dynexcel logo](pathname:///odoo/20/digital_invoicing/screenshots/dynexcel-logo.png)
-
-![Dynexcel icon](pathname:///odoo/20/digital_invoicing/screenshots/dynexcel-icon.png)
-
 - Email: **info@dynexcel.com**
 - Phone: **+92 300 0049390**
-- App icon as installed in Odoo:
-  ![Module icon](pathname:///odoo/20/digital_invoicing/screenshots/icon.png)
