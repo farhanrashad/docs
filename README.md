@@ -38,8 +38,8 @@ Browse the available application documentation below.
 
 | Application | Description | Documentation |
 |------------|-------------|---------------|
-| ZKTeco Biometric Attendance Integration | Biometric attendance synchronization between ZKTeco devices and Odoo | [Open Documentation](zkteco/README.md) |
-| Workforce Operations Suite | Core workforce shell with shift planning and attendance documentation | [Open Documentation](workforce/README.md) |
+| ZKTeco Biometric Attendance Integration | Biometric attendance synchronization between ZKTeco devices and Odoo | [Open Documentation](https://docs.dynexcel.com/odoo/18/integrations/de_zkteco_attend/) |
+| Workforce Operations Suite | Core workforce shell with shift planning and attendance documentation | [Open Documentation](https://docs.dynexcel.com/odoo/18/hr-workforce/dx_workforce_operations/) |
 
 > Additional application documentation will be added here as new solutions are published.
 
