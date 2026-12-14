@@ -61,6 +61,21 @@ const config = {
       },
     ],
     [
+      '@docusaurus/plugin-client-redirects',
+      {
+        redirects: [
+          {from: '/odoo/20/account_enterprise/', to: '/odoo/20/accounting/account_enterprise/'},
+          {from: '/odoo/20/digital_invoicing/', to: '/odoo/20/accounting/digital_invoicing/'},
+          {from: '/odoo/20/apollo_connector/', to: '/odoo/20/sales/apollo_connector/'},
+          {from: '/odoo/20/gatepass/', to: '/odoo/20/inventory/gatepass/'},
+          {from: '/odoo/20/internal_material_requisition/', to: '/odoo/20/inventory/internal_material_requisition/'},
+          {from: '/odoo/20/mrp_shopfloor/', to: '/odoo/20/supply-chain/mrp_shopfloor/'},
+          {from: '/odoo/20/dynamic_approvals/', to: '/odoo/20/extra-tools/dynamic_approvals/'},
+          {from: '/odoo/20/project_agile/', to: '/odoo/20/services/project_agile/'},
+        ],
+      },
+    ],
+    [
       '@easyops-cn/docusaurus-search-local',
       {
         indexDocs: true,

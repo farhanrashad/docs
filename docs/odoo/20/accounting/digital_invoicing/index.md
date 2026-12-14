@@ -6,7 +6,7 @@ sidebar_label: "Digital Invoicing (FBR)"
 
 # Digital Invoicing (FBR)
 
-![Digital Invoicing banner](pathname:///odoo/20/digital_invoicing/screenshots/banner.gif)
+![Digital Invoicing banner](pathname:///odoo/20/accounting/digital_invoicing/screenshots/banner.gif)
 
 *FBR Digital Invoicing integration for Pakistan — built for Odoo 20 Accounting.*
 
@@ -122,15 +122,15 @@ On any submitted invoice, a smart button shows the number of FBR log entries. Ma
 
 ## Watch it in action
 
-![Demo: instant submission and QR](pathname:///odoo/20/digital_invoicing/screenshots/promo_1.gif)
+![Demo: instant submission and QR](pathname:///odoo/20/accounting/digital_invoicing/screenshots/promo_1.gif)
 
 *Instant invoice submission with the QR code generated on the invoice.*
 
-![Demo: master data and HS code sync](pathname:///odoo/20/digital_invoicing/screenshots/promo_2.gif)
+![Demo: master data and HS code sync](pathname:///odoo/20/accounting/digital_invoicing/screenshots/promo_2.gif)
 
 *Automated import of FBR master data and live HS-code / UOM configuration.*
 
-![Demo: sandbox scenario testing](pathname:///odoo/20/digital_invoicing/screenshots/promo_3.gif)
+![Demo: sandbox scenario testing](pathname:///odoo/20/accounting/digital_invoicing/screenshots/promo_3.gif)
 
 *Running FBR sandbox scenarios and reading the response on the invoice.*
 

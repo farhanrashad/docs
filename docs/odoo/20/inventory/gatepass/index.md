@@ -6,7 +6,7 @@ sidebar_label: "Gate Pass & Vehicle Security"
 
 # Gate Pass & Vehicle Security Management
 
-![Gate Pass banner](pathname:///odoo/20/gatepass/screenshots/banner.gif)
+![Gate Pass banner](pathname:///odoo/20/inventory/gatepass/screenshots/banner.gif)
 
 *Gate security for factories and warehouses on Odoo 20 — four gate pass types, an offline guard kiosk, and two-stage weighbridge (kanta) control tied to your sales, purchase and inventory documents.*
 
@@ -70,7 +70,7 @@ Module: `dx_gatepass` · Odoo version: **20**
 **Standalone Guard Kiosk**
 - Choose which employees are guards, then **copy the kiosk link** (or regenerate it). Open that link on the gate device — full screen, no Odoo menus, no login screen.
 
-![Gate Pass settings](pathname:///odoo/20/gatepass/screenshots/10_settings_config.png)
+![Gate Pass settings](pathname:///odoo/20/inventory/gatepass/screenshots/10_settings_config.png)
 
 *The settings screen: gate enforcement, weighbridge tolerance and the kiosk link.*
 
@@ -82,11 +82,11 @@ Gate passes are created either in Odoo or straight from the gate kiosk.
 
 **Flow on the form:** Draft → **Submit** → **Approve** (by the store/dispatch approver) → the guard completes the crossing at the gate.
 
-![Gate pass list](pathname:///odoo/20/gatepass/screenshots/02_gatepass_list.png)
+![Gate pass list](pathname:///odoo/20/inventory/gatepass/screenshots/02_gatepass_list.png)
 
 *The gate pass register — colour-coded states and weighment badges at a glance.*
 
-![Inward gate pass form](pathname:///odoo/20/gatepass/screenshots/03_gatepass_form_igp.png)
+![Inward gate pass form](pathname:///odoo/20/inventory/gatepass/screenshots/03_gatepass_form_igp.png)
 
 *An inward gate pass with its items, weighbridge tab and gate stamps.*
 
@@ -94,7 +94,7 @@ Gate passes are created either in Odoo or straight from the gate kiosk.
 
 RGP requires an **expected return date**. When the truck gates out, stocked items are moved to the repair-custody location automatically. As material comes back, the guard creates a **Return IGP**, and the returned quantities reconcile against the original pass — *Partially Returned* until everything is back. A daily check alerts the maintenance and audit teams about overdue RGPs, with days-outside counts.
 
-![Repair custody and chatter photos](pathname:///odoo/20/gatepass/screenshots/05_gatepass_chatter_photos.png)
+![Repair custody and chatter photos](pathname:///odoo/20/inventory/gatepass/screenshots/05_gatepass_chatter_photos.png)
 
 *Chatter with colour-coded gate events and the truck/CNIC photos attached by the guard.*
 
@@ -106,33 +106,33 @@ Open the kiosk link on the gate device:
 2. **Enter PIN** — the numeric keypad locks the screen after a minute of idle time; guards can change their PIN from the menu.
 3. **Main queue** — the left panel lists passes *Ready at Gate* (approved and waiting) and *Confirmed*. The search box matches QR scans, pass number, vehicle, driver, CNIC or transporter. The badge in the top bar shows anything waiting to sync when offline.
 
-![Kiosk guard selection](pathname:///odoo/20/gatepass/screenshots/11_kiosk_guard_select.png)
+![Kiosk guard selection](pathname:///odoo/20/inventory/gatepass/screenshots/11_kiosk_guard_select.png)
 
 *Guard selection screen on the kiosk.*
 
-![Kiosk PIN pad](pathname:///odoo/20/gatepass/screenshots/12_kiosk_pin_pad.png)
+![Kiosk PIN pad](pathname:///odoo/20/inventory/gatepass/screenshots/12_kiosk_pin_pad.png)
 
 *PIN login — the same keypad style as attendance kiosks.*
 
-![Kiosk main queue](pathname:///odoo/20/gatepass/screenshots/13_kiosk_main_queue.png)
+![Kiosk main queue](pathname:///odoo/20/inventory/gatepass/screenshots/13_kiosk_main_queue.png)
 
 *The gate terminal: search/scan toolbar, ready and confirmed queues, and the detail panel.*
 
 4. **Truck arriving with goods** — press **+ New Truck Entry (IGP)**: select one or more open purchase orders (or log material with no PO — it is held as *Pending PO* and buyers are notified), fill vehicle/driver details, record the first weighment if already weighed, then **Create & Post**.
 
-![Kiosk new truck entry](pathname:///odoo/20/gatepass/screenshots/14_kiosk_new_igp_draft.png)
+![Kiosk new truck entry](pathname:///odoo/20/inventory/gatepass/screenshots/14_kiosk_new_igp_draft.png)
 
 *New inward entry: PO selection, vehicle and driver, first weighment, draft or post.*
 
 5. **On the pass panel** — photograph the truck/load and the driver's CNIC or licence, adjust item quantities, record the second weighment, set the gate date and in/out times (each has a "Now" shortcut), then press **Post & Confirm** or **Confirm Gate Out / Gate In**.
 
-![Kiosk weighment and times](pathname:///odoo/20/gatepass/screenshots/15_kiosk_detail_weigh_times.png)
+![Kiosk weighment and times](pathname:///odoo/20/inventory/gatepass/screenshots/15_kiosk_detail_weigh_times.png)
 
 *Two-stage kanta entry and gate time stamps on the pass panel.*
 
 6. **Print the slip** — every pass prints with a QR code, party and vehicle details, item list with serials, weighbridge summary and three signature lines.
 
-![Printed QR slip](pathname:///odoo/20/gatepass/screenshots/16_kiosk_print_qr_slip.png)
+![Printed QR slip](pathname:///odoo/20/inventory/gatepass/screenshots/16_kiosk_print_qr_slip.png)
 
 *The printed gate pass slip with QR and signature blocks.*
 
@@ -146,11 +146,11 @@ Each weighment record holds a kanta slip number, tare, gross and the calculated 
 - **Beyond tolerance** — soft warning on the chatter (default), or the pass is **Hard-Blocked** if the company option is enabled; a gate pass administrator can override with a stated reason, which stays on the record.
 - Only one weighment entered (gross or tare) shows as **partial** — the classic first-weigh-at-entry, second-weigh-at-exit pattern.
 
-![Weighbridge tab](pathname:///odoo/20/gatepass/screenshots/04_gatepass_weighbridge_tab.png)
+![Weighbridge tab](pathname:///odoo/20/inventory/gatepass/screenshots/04_gatepass_weighbridge_tab.png)
 
 *The Weighbridge (Kanta) tab on a gate pass: tickets, weights, variance and result.*
 
-![Weighbridge logs](pathname:///odoo/20/gatepass/screenshots/06_weighbridge_logs.png)
+![Weighbridge logs](pathname:///odoo/20/inventory/gatepass/screenshots/06_weighbridge_logs.png)
 
 *All weighbridge tickets under Operations ‣ Weighbridge (Kanta) Logs.*
 
@@ -160,7 +160,7 @@ Weighbridge hardware can also push weights directly using the API key in setting
 
 Every gate crossing writes a vehicle log — number, driver, CNIC, transporter, entry and exit times, and the guard on duty — under **Gate Pass ‣ Operations ‣ Vehicle & Driver Logs**.
 
-![Vehicle and driver logs](pathname:///odoo/20/gatepass/screenshots/07_vehicle_driver_logs.png)
+![Vehicle and driver logs](pathname:///odoo/20/inventory/gatepass/screenshots/07_vehicle_driver_logs.png)
 
 *The vehicle and driver register for the gate.*
 
@@ -168,37 +168,37 @@ Every gate crossing writes a vehicle log — number, driver, CNIC, transporter, 
 
 **Gate Pass ‣ Dashboard** — an executive view: today's in/out counts by pass type, a 7-day trend, open repair custody, blocked alerts and the latest vehicle movements.
 
-![Dashboard](pathname:///odoo/20/gatepass/screenshots/01_dashboard.png)
+![Dashboard](pathname:///odoo/20/inventory/gatepass/screenshots/01_dashboard.png)
 
 *The dashboard with KPI cards, trend and alerts.*
 
 **Gate Pass ‣ Reporting ‣ Gate Pass Analysis** — interactive movement analysis: group by type, state, partner or date, review turnaround times, export to CSV.
 
-![Movement analysis](pathname:///odoo/20/gatepass/screenshots/08_analysis_movement.png)
+![Movement analysis](pathname:///odoo/20/inventory/gatepass/screenshots/08_analysis_movement.png)
 
 *Gate pass analysis with grouping and turnaround insight.*
 
 **Gate Pass ‣ Reporting ‣ Weighbridge & Variance Analysis** — the same depth for kanta records: OK, warning, blocked and partial weighments with variance.
 
-![Weighbridge variance analysis](pathname:///odoo/20/gatepass/screenshots/09_analysis_weighbridge.png)
+![Weighbridge variance analysis](pathname:///odoo/20/inventory/gatepass/screenshots/09_analysis_weighbridge.png)
 
 *Weighbridge variance analysis report.*
 
 ## Watch it in action
 
-![Demo: dashboard and analysis](pathname:///odoo/20/gatepass/screenshots/01_dashboard_and_analysis.gif)
+![Demo: dashboard and analysis](pathname:///odoo/20/inventory/gatepass/screenshots/01_dashboard_and_analysis.gif)
 
 *Dashboard KPIs and the two analysis reports.*
 
-![Demo: PIN login to gate release](pathname:///odoo/20/gatepass/screenshots/02_kiosk_pin_to_gate.gif)
+![Demo: PIN login to gate release](pathname:///odoo/20/inventory/gatepass/screenshots/02_kiosk_pin_to_gate.gif)
 
 *Guard login through to confirming a truck at the gate.*
 
-![Demo: weighbridge and slip printing](pathname:///odoo/20/gatepass/screenshots/03_kiosk_weighbridge_and_print.gif)
+![Demo: weighbridge and slip printing](pathname:///odoo/20/inventory/gatepass/screenshots/03_kiosk_weighbridge_and_print.gif)
 
 *Recording weighments and printing the QR slip at the kiosk.*
 
-![Demo: ERP integration overview](pathname:///odoo/20/gatepass/screenshots/04_erp_integration_overview.gif)
+![Demo: ERP integration overview](pathname:///odoo/20/inventory/gatepass/screenshots/04_erp_integration_overview.gif)
 
 *How sales, purchase and inventory documents link to gate passes.*
 

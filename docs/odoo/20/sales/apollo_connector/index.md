@@ -6,7 +6,7 @@ sidebar_label: "Apollo Connector"
 
 # Apollo Connector
 
-![Apollo Connector banner](pathname:///odoo/20/apollo_connector/screenshots/banner.gif)
+![Apollo Connector banner](pathname:///odoo/20/sales/apollo_connector/screenshots/banner.gif)
 
 *Apollo Connector for Odoo 20 — two-way sync between Odoo CRM and Apollo.io.*
 
@@ -57,7 +57,7 @@ Then use the buttons on the form in this order:
 2. **Confirm** — activates the instance.
 3. **Fetch Apollo Lists** — downloads your Apollo lists into Odoo.
 
-![Apollo instance form](pathname:///odoo/20/apollo_connector/screenshots/screen_1_multi_account.png)
+![Apollo instance form](pathname:///odoo/20/sales/apollo_connector/screenshots/screen_1_multi_account.png)
 
 *The instance form: enter the API key, test the connection, then confirm it. Multiple Apollo accounts can be managed side by side.*
 
@@ -71,7 +71,7 @@ Open your instance and use the **Auto-Import & Defaults** tab:
 - **Auto Enrich on Import** — newly imported records are enriched from Apollo right away (this consumes Apollo credits).
 - **Default Salesperson / Default Team** — who owns imported records.
 
-![Auto-import and defaults](pathname:///odoo/20/apollo_connector/screenshots/screen_2_auto_import_defaults.png)
+![Auto-import and defaults](pathname:///odoo/20/sales/apollo_connector/screenshots/screen_2_auto_import_defaults.png)
 
 *Auto-import settings and default owner/team for records coming from Apollo.*
 
@@ -99,7 +99,7 @@ Go to **CRM ‣ Apollo ‣ Apollo Lists**. Each list shows its Apollo ID, record
 - **Queue** — schedule the import to run in the background.
 - Tick **Auto-Import** on a list to include it in the hourly automatic import.
 
-![Apollo Lists](pathname:///odoo/20/apollo_connector/screenshots/screen_3_apollo_lists.png)
+![Apollo Lists](pathname:///odoo/20/sales/apollo_connector/screenshots/screen_3_apollo_lists.png)
 
 *Your Apollo lists inside Odoo, each ready for an immediate or queued import.*
 
@@ -112,7 +112,7 @@ Go to **CRM ‣ Apollo ‣ Sync Queue**. Every background job appears here with 
 - **Run Now** on a pending or failed job to execute it immediately.
 - **Reset to Pending** to retry a failed job (jobs also retry automatically up to three times).
 
-![Sync Queue](pathname:///odoo/20/apollo_connector/screenshots/screen_4_sync_queue.png)
+![Sync Queue](pathname:///odoo/20/sales/apollo_connector/screenshots/screen_4_sync_queue.png)
 
 *The sync queue with status badges, retry counts and Run Now / Reset buttons.*
 
@@ -120,7 +120,7 @@ Go to **CRM ‣ Apollo ‣ Sync Queue**. Every background job appears here with 
 
 Imported opportunities and contacts live in the normal CRM screens. Each synced record carries an **Apollo** page on its form showing the Apollo reference, whether it was enriched, the last sync date, and whether it is waiting to be pushed to Apollo. From list views you can use the **Sync Apollo** and **Enrich from Apollo** actions, and managers can run a **Search People** prospect search directly from the opportunities list.
 
-![CRM opportunities created from Apollo](pathname:///odoo/20/apollo_connector/screenshots/screen_5_crm_opportunities.png)
+![CRM opportunities created from Apollo](pathname:///odoo/20/sales/apollo_connector/screenshots/screen_5_crm_opportunities.png)
 
 *Opportunities and contacts created and updated by the connector, visible in the standard CRM views.*
 
@@ -128,21 +128,21 @@ Imported opportunities and contacts live in the normal CRM screens. Each synced 
 
 Go to **CRM ‣ Configuration ‣ Apollo ‣ Sync Logs** for a full audit trail. Each entry shows the operation (list fetch, list import, export, enrichment), whether it succeeded, and how many records were created, updated, skipped or failed.
 
-![Sync Logs](pathname:///odoo/20/apollo_connector/screenshots/screen_6_sync_logs.png)
+![Sync Logs](pathname:///odoo/20/sales/apollo_connector/screenshots/screen_6_sync_logs.png)
 
 *Sync log history with per-operation status and record counts.*
 
 ## Watch it in action
 
-![Demo: automated list import](pathname:///odoo/20/apollo_connector/screenshots/promo_1_list_import.gif)
+![Demo: automated list import](pathname:///odoo/20/sales/apollo_connector/screenshots/promo_1_list_import.gif)
 
 *Automatic, incremental import of Apollo lists into Odoo CRM.*
 
-![Demo: multiple Apollo accounts](pathname:///odoo/20/apollo_connector/screenshots/promo_2_multi_account.gif)
+![Demo: multiple Apollo accounts](pathname:///odoo/20/sales/apollo_connector/screenshots/promo_2_multi_account.gif)
 
 *Configuring and running more than one Apollo account from Odoo.*
 
-![Demo: background sync queue](pathname:///odoo/20/apollo_connector/screenshots/promo_3_queue_sync.gif)
+![Demo: background sync queue](pathname:///odoo/20/sales/apollo_connector/screenshots/promo_3_queue_sync.gif)
 
 *The background sync queue processing imports and enrichment jobs.*
 

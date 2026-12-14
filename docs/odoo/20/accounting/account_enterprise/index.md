@@ -6,7 +6,7 @@ sidebar_label: "Accounting Enterprise Reports"
 
 # Accounting Enterprise Reports
 
-![Accounting Enterprise Reports banner](pathname:///odoo/20/account_enterprise/screenshots/banner.gif)
+![Accounting Enterprise Reports banner](pathname:///odoo/20/accounting/account_enterprise/screenshots/banner.gif)
 
 *Enterprise-style financial statements and a split-view bank reconciliation workspace for Odoo 20 Community — interactive reports, audit ledgers, aged and tax reports, plus PDF/XLSX exports, with no Enterprise licence required.*
 
@@ -66,45 +66,45 @@ The module also surfaces the full Accounting roles (Basic, Read-Only/Auditor, Ac
 
 Open any statement to get a live, hierarchical view with expandable lines, KPI cards and charts. Use the filters to change the date range, add comparison periods or columns, and scope by journal or analytic account.
 
-![Profit and Loss](pathname:///odoo/20/account_enterprise/screenshots/screenshot_01_profit_and_loss.png)
+![Profit and Loss](pathname:///odoo/20/accounting/account_enterprise/screenshots/screenshot_01_profit_and_loss.png)
 
 *Profit and Loss with operating income, COGS, expenses and net profit hierarchy.*
 
-![Report filters and exports](pathname:///odoo/20/account_enterprise/screenshots/screenshot_02_report_filters_exports.png)
+![Report filters and exports](pathname:///odoo/20/accounting/account_enterprise/screenshots/screenshot_02_report_filters_exports.png)
 
 *Filter by date, comparison periods, journals and analytic accounts — then export to PDF or XLSX.*
 
-![Balance Sheet](pathname:///odoo/20/account_enterprise/screenshots/screenshot_03_balance_sheet.png)
+![Balance Sheet](pathname:///odoo/20/accounting/account_enterprise/screenshots/screenshot_03_balance_sheet.png)
 
 *Balance Sheet with assets, liabilities and equity, and balanced real-time totals.*
 
-![Cash Flow Statement](pathname:///odoo/20/account_enterprise/screenshots/screenshot_04_cash_flow.png)
+![Cash Flow Statement](pathname:///odoo/20/accounting/account_enterprise/screenshots/screenshot_04_cash_flow.png)
 
 *Cash Flow with operating, investing and financing movements and closing cash.*
 
 ## Audit, partner and tax reports
 
-![Trial Balance](pathname:///odoo/20/account_enterprise/screenshots/screenshot_05_trial_balance.png)
+![Trial Balance](pathname:///odoo/20/accounting/account_enterprise/screenshots/screenshot_05_trial_balance.png)
 
 *Trial Balance with initial balance, period debit/credit and ending balance.*
 
-![General Ledger](pathname:///odoo/20/account_enterprise/screenshots/screenshot_06_general_ledger.png)
+![General Ledger](pathname:///odoo/20/accounting/account_enterprise/screenshots/screenshot_06_general_ledger.png)
 
 *General Ledger with running balances and expandable move lines.*
 
-![Partner Ledger](pathname:///odoo/20/account_enterprise/screenshots/screenshot_07_partner_ledger.png)
+![Partner Ledger](pathname:///odoo/20/accounting/account_enterprise/screenshots/screenshot_07_partner_ledger.png)
 
 *Partner Ledger for customer and vendor balances with drill-down to documents.*
 
-![Aged Receivable](pathname:///odoo/20/account_enterprise/screenshots/screenshot_08_aged_receivable.png)
+![Aged Receivable](pathname:///odoo/20/accounting/account_enterprise/screenshots/screenshot_08_aged_receivable.png)
 
 *Aged Receivable across At Date, 1-30, 31-60, 61-90, 91-120 and Older buckets.*
 
-![Aged Payable](pathname:///odoo/20/account_enterprise/screenshots/screenshot_09_aged_payable.png)
+![Aged Payable](pathname:///odoo/20/accounting/account_enterprise/screenshots/screenshot_09_aged_payable.png)
 
 *Aged Payable to plan vendor payments and cash outflow.*
 
-![Tax Report](pathname:///odoo/20/account_enterprise/screenshots/screenshot_10_tax_report.png)
+![Tax Report](pathname:///odoo/20/accounting/account_enterprise/screenshots/screenshot_10_tax_report.png)
 
 *Tax Report with sales taxes, purchase taxes and net tax.*
 
@@ -112,33 +112,33 @@ Open any statement to get a live, hierarchical view with expandable lines, KPI c
 
 Open **Accounting ‣ Transactions ‣ Bank Reconciliation** (the "Bank Matching" action). The bank journal card also shows a **"to reconcile"** button that opens the workspace pre-filtered to unreconciled statement lines.
 
-![Bank reconciliation matching](pathname:///odoo/20/account_enterprise/screenshots/screenshot_11_bank_recon_matching.png)
+![Bank reconciliation matching](pathname:///odoo/20/accounting/account_enterprise/screenshots/screenshot_11_bank_recon_matching.png)
 
 *Split-view matching: statement lines on the left, match items and validation on the right.*
 
-![Bank reconciliation accounts, tax and analytics](pathname:///odoo/20/account_enterprise/screenshots/screenshot_12_bank_recon_account_analytics.png)
+![Bank reconciliation accounts, tax and analytics](pathname:///odoo/20/accounting/account_enterprise/screenshots/screenshot_12_bank_recon_account_analytics.png)
 
 *Assign counterpart accounts, tax/WHT and multi-plan analytic distribution.*
 
-![Bank reconciliation search and models](pathname:///odoo/20/account_enterprise/screenshots/screenshot_13_bank_recon_models.png)
+![Bank reconciliation search and models](pathname:///odoo/20/accounting/account_enterprise/screenshots/screenshot_13_bank_recon_models.png)
 
 *Odoo-style search bar (journal, cash in/out, matched) with one-click reconciliation models.*
 
 ## Watch it in action
 
-![Real-time Profit & Loss and Balance Sheet](pathname:///odoo/20/account_enterprise/screenshots/promo_1_financial_reports.gif)
+![Real-time Profit & Loss and Balance Sheet](pathname:///odoo/20/accounting/account_enterprise/screenshots/promo_1_financial_reports.gif)
 
 *Live financial statements with drill-down.*
 
-![Smart bank reconciliation workspace](pathname:///odoo/20/account_enterprise/screenshots/promo_2_bank_reconciliation.gif)
+![Smart bank reconciliation workspace](pathname:///odoo/20/accounting/account_enterprise/screenshots/promo_2_bank_reconciliation.gif)
 
 *The split-view bank matching workflow.*
 
-![Trial balance, ledgers and exports](pathname:///odoo/20/account_enterprise/screenshots/promo_3_audit_exports.gif)
+![Trial balance, ledgers and exports](pathname:///odoo/20/accounting/account_enterprise/screenshots/promo_3_audit_exports.gif)
 
 *Audit reports and formatted PDF/XLSX exports.*
 
-![Invoice matching and analytic split](pathname:///odoo/20/account_enterprise/screenshots/promo_4_bank_recon_matching.gif)
+![Invoice matching and analytic split](pathname:///odoo/20/accounting/account_enterprise/screenshots/promo_4_bank_recon_matching.gif)
 
 *Matching invoices, balanced validation and analytic split.*
 

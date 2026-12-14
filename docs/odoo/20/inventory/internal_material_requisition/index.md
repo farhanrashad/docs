@@ -6,7 +6,7 @@ sidebar_label: "Internal Material Requisitions"
 
 # Internal Material Requisitions
 
-![Internal Material Requisitions banner](pathname:///odoo/20/internal_material_requisition/screenshots/banner.gif)
+![Internal Material Requisitions banner](pathname:///odoo/20/inventory/internal_material_requisition/screenshots/banner.gif)
 
 *Controlled store requisition and issue for Odoo 20 — employees request material without Inventory access, managers approve, storekeepers issue, and costs post to the right cost centre.*
 
@@ -55,19 +55,19 @@ These map to the module's security groups (Requester, Approver, Storekeeper, Adm
 
 **1. Material request** — a requester opens **Requisitions ‣ Requisitions ‣ My Requisitions ‣ New** and fills in the request date, department, cost centre, source and destination locations, and products. Each line shows the live available stock for its source location (green/red indicator) alongside approved and issued quantities.
 
-![Requisition form, locations, live stock and audit trail](pathname:///odoo/20/internal_material_requisition/screenshots/01_requisition_form.png)
+![Requisition form, locations, live stock and audit trail](pathname:///odoo/20/inventory/internal_material_requisition/screenshots/01_requisition_form.png)
 
 *The requisition form: store-issue smart button, department/cost centre, per-line source and destination locations, live stock and the chatter audit trail.*
 
 **2. Department approval** — the manager receives an automatic to-do activity, reviews the request, can adjust the approved quantities, and either approves or rejects with a mandatory reason.
 
-![All requisitions with predefined filters](pathname:///odoo/20/internal_material_requisition/screenshots/02_all_requisitions_filters.png)
+![All requisitions with predefined filters](pathname:///odoo/20/inventory/internal_material_requisition/screenshots/02_all_requisitions_filters.png)
 
 *The All Requisitions list with the My Requests, To Approve, To Issue and Urgent filters and live status badges.*
 
 **3. Store issue** — once approved, the storekeeper presses **Create Store Issue** to generate and reserve an internal transfer linked to the employee's Work Contact. Partial issues are supported, and the requisition lifecycle moves **Approved → Issue In Progress → Issued** as the transfers validate.
 
-![Controlled store issue and lifecycle](pathname:///odoo/20/internal_material_requisition/screenshots/03_store_issue_flow.png)
+![Controlled store issue and lifecycle](pathname:///odoo/20/inventory/internal_material_requisition/screenshots/03_store_issue_flow.png)
 
 *The Create Store Issue button and the five-stage lifecycle.*
 
@@ -77,7 +77,7 @@ These map to the module's security groups (Requester, Approver, Storekeeper, Adm
 
 Under **Requisitions ‣ Reporting ‣ Requisition Analysis**, analyse departmental consumption by department, cost centre, product and month using Pivot and Graph views. Print the formatted **Material Requisition / Store Issue Slip** (PDF) with four approval and handover signature blocks.
 
-![Requisition analysis and printable slip](pathname:///odoo/20/internal_material_requisition/screenshots/04_requisition_analysis.png)
+![Requisition analysis and printable slip](pathname:///odoo/20/inventory/internal_material_requisition/screenshots/04_requisition_analysis.png)
 
 *Requisition analysis by department, cost centre, product and month, plus the printable PDF slip.*
 

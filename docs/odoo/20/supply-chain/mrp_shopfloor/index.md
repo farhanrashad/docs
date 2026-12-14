@@ -6,7 +6,7 @@ sidebar_label: "Shop Floor"
 
 # Shop Floor
 
-![Shop Floor banner](pathname:///odoo/20/mrp_shopfloor/screenshots/banner.gif)
+![Shop Floor banner](pathname:///odoo/20/supply-chain/mrp_shopfloor/screenshots/banner.gif)
 
 *A standalone, tablet-ready Shop Floor MES kiosk for Odoo 20 Community — PIN operator login, mandatory SOP gates, live timers, scrap and downtime logging, and switchable dark and light factory themes.*
 
@@ -55,11 +55,11 @@ Access is granted through the **Shop Floor Kiosk Operator** group.
    - **Appearance** — choose the default **Light** or **Dark** theme.
 4. On each work centre, set a mandatory **terminal code** (e.g. `SF-KIOSK-04`) to generate a dedicated read-only URL that filters operations for that machine and its authorised operators.
 
-![Global Manufacturing kiosk settings](pathname:///odoo/20/mrp_shopfloor/screenshots/08_mrp_settings_kiosk.png)
+![Global Manufacturing kiosk settings](pathname:///odoo/20/supply-chain/mrp_shopfloor/screenshots/08_mrp_settings_kiosk.png)
 
 *Kiosk mode, terminal ID and the auto-generated read-only kiosk URL in Manufacturing settings.*
 
-![Per-work-centre terminal code and URL](pathname:///odoo/20/mrp_shopfloor/screenshots/09_workcenter_terminal_url.png)
+![Per-work-centre terminal code and URL](pathname:///odoo/20/supply-chain/mrp_shopfloor/screenshots/09_workcenter_terminal_url.png)
 
 *A work centre's terminal code and its dedicated station URL.*
 
@@ -68,39 +68,39 @@ Access is granted through the **Shop Floor Kiosk Operator** group.
 1. **Select the operator** — tap the operator's card in the directory (searchable by name, badge ID or work centre).
 2. **Enter the PIN** — a touch-friendly 4-digit keypad verifies the badge and unlocks the station.
 
-![Kiosk login and PIN pad](pathname:///odoo/20/mrp_shopfloor/screenshots/01_kiosk_login_dark.png)
+![Kiosk login and PIN pad](pathname:///odoo/20/supply-chain/mrp_shopfloor/screenshots/01_kiosk_login_dark.png)
 
 *Company-branded kiosk login with the operator directory and 2-step PIN keypad.*
 
 3. **Operator workspace** — the station shows a live KPI strip (In-Progress, Ready/Pending, Units Produced, OEE) and work-order cards that can be filtered by status or by scanning an MO barcode.
 
-![Operator workspace — dark mode](pathname:///odoo/20/mrp_shopfloor/screenshots/02_kiosk_workspace_dark.png)
+![Operator workspace — dark mode](pathname:///odoo/20/supply-chain/mrp_shopfloor/screenshots/02_kiosk_workspace_dark.png)
 
 *The live workspace in Dark Mode with the KPI strip and work-order cards.*
 
-![Operator workspace — light mode](pathname:///odoo/20/mrp_shopfloor/screenshots/03_kiosk_workspace_light.png)
+![Operator workspace — light mode](pathname:///odoo/20/supply-chain/mrp_shopfloor/screenshots/03_kiosk_workspace_light.png)
 
 *The same workspace in high-visibility Light Mode.*
 
 4. **Run the worksheet** — start the operation, work through the SOP checklist, scan BOM components, record QC checkpoints and produced quantities with +1 / +5 / Custom buttons, and track the live duration timer.
 
-![Worksheet with the locked SOP gate](pathname:///odoo/20/mrp_shopfloor/screenshots/04_worksheet_instructions_locked.png)
+![Worksheet with the locked SOP gate](pathname:///odoo/20/supply-chain/mrp_shopfloor/screenshots/04_worksheet_instructions_locked.png)
 
 *The SOP checklist alongside the live timer; the completion gate stays locked while steps remain.*
 
-![Worksheet unlocked at 100% SOP](pathname:///odoo/20/mrp_shopfloor/screenshots/05_worksheet_completed_unlocked.png)
+![Worksheet unlocked at 100% SOP](pathname:///odoo/20/supply-chain/mrp_shopfloor/screenshots/05_worksheet_completed_unlocked.png)
 
 *Once all SOP steps are verified, the completion button unlocks.*
 
 5. **Quick actions** — from the three-dot menu on a card, report scrap, raise a Block/Downtime alert, or open full work-order details.
 
-![Work order quick options menu](pathname:///odoo/20/mrp_shopfloor/screenshots/06_options_popup.png)
+![Work order quick options menu](pathname:///odoo/20/supply-chain/mrp_shopfloor/screenshots/06_options_popup.png)
 
 *The card action menu for scrap, downtime blocks and details.*
 
 6. **Change PIN** — operators update their own 4-digit PIN from the kiosk header; it syncs straight to their Odoo Employee record.
 
-![Self-service PIN change](pathname:///odoo/20/mrp_shopfloor/screenshots/07_change_pin_modal.png)
+![Self-service PIN change](pathname:///odoo/20/supply-chain/mrp_shopfloor/screenshots/07_change_pin_modal.png)
 
 *The self-service Change PIN modal.*
 
@@ -108,21 +108,21 @@ Access is granted through the **Shop Floor Kiosk Operator** group.
 
 SOP steps are defined on the **Instructions** tab of a BoM operation. Every Manufacturing Order created from that BoM inherits the instructions into the kiosk worksheet, where they become a mandatory gate before the operation can be completed.
 
-![BoM operation SOP instructions](pathname:///odoo/20/mrp_shopfloor/screenshots/10_bom_operation_instructions.png)
+![BoM operation SOP instructions](pathname:///odoo/20/supply-chain/mrp_shopfloor/screenshots/10_bom_operation_instructions.png)
 
 *Ordered SOP steps configured on a BoM operation.*
 
 ## Watch it in action
 
-![Supply Chain: access and security](pathname:///odoo/20/mrp_shopfloor/screenshots/promo_pin_kiosk.gif)
+![Supply Chain: access and security](pathname:///odoo/20/supply-chain/mrp_shopfloor/screenshots/promo_pin_kiosk.gif)
 
 *Two-step PIN kiosk login and the live KPI dashboard.*
 
-![SOP execution gate and live timer](pathname:///odoo/20/mrp_shopfloor/screenshots/promo_execution_instructions.gif)
+![SOP execution gate and live timer](pathname:///odoo/20/supply-chain/mrp_shopfloor/screenshots/promo_execution_instructions.gif)
 
 *The mandatory instruction gate, component scan and live timer.*
 
-![Quick actions, scrap/block and dual themes](pathname:///odoo/20/mrp_shopfloor/screenshots/promo_options_themes.gif)
+![Quick actions, scrap/block and dual themes](pathname:///odoo/20/supply-chain/mrp_shopfloor/screenshots/promo_options_themes.gif)
 
 *Report scrap, raise a block, change PIN and switch themes.*
 

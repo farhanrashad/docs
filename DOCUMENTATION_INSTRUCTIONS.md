@@ -29,15 +29,22 @@ Before writing documentation:
 Documentation is organized under the versioned portal paths:
 
 ```text
-docs/odoo/18/<category>/<technical_module_name>/
-docs/odoo/19/<category>/<technical_module_name>/
-docs/odoo/20/<category>/<technical_module_name>/
+docs/odoo/18/<category>/<module_name>/
+docs/odoo/19/<category>/<module_name>/
+docs/odoo/20/<category>/<module_name>/
 ```
+
+The category comes from the module manifest `category`, using only its
+top-level segment, lowercased and kebab-cased (for example
+`Accounting/Reporting` becomes `accounting`, `Supply Chain/Manufacturing`
+becomes `supply-chain`). The module directory uses the technical module name
+without the `de_` or `dx_` prefix (for example `de_apollo_connector` becomes
+`sales/apollo_connector`).
 
 The module landing page is `index.md`. The canonical module URL is:
 
 ```text
-/odoo/<version>/<category>/<technical_module_name>/
+/odoo/<version>/<category>/<module_name>/
 ```
 
 The URL is generated from the module directory path. Do not manually invent a
@@ -45,7 +52,7 @@ different URL or use the display name in the path. A new module is published
 by creating this directory and its landing page:
 
 ```text
-docs/odoo/<version>/<category>/<technical_module_name>/index.md
+docs/odoo/<version>/<category>/<module_name>/index.md
 ```
 
 The landing page must start with frontmatter so that `index` is never used as
@@ -63,7 +70,7 @@ The version sidebar is generated from these directories at build time. A
 category or module directory containing Markdown files is included
 automatically; no separate sidebar entry is required for each module.
 
-The left sidebar link text uses the module display name, while the URL uses the exact technical module name. Every module entry must be clickable and must open its module landing page. Sub-pages such as installation, configuration and workflow remain nested below that module.
+The left sidebar link text uses the module display name, while the URL uses the technical module name without the `de_`/`dx_` prefix. Every module entry must be clickable and must open its module landing page. Sub-pages such as installation, configuration and workflow remain nested below that module.
 
 Add the module to the sidebar for its own Odoo version only. Use the category and nested module structure already defined for that version; do not add a module to another version without source evidence.
 
@@ -80,7 +87,7 @@ The module's original source files must remain unchanged. For every module:
 2. Copy every PNG into:
 
    ```text
-   assets/odoo/<version>/<technical_module_name>/screenshots/
+   assets/odoo/<version>/<category>/<module_name>/screenshots/
    ```
 
 3. Preserve the original filename and source ordering. Preserve nested relative folders if duplicate names require them.
@@ -94,7 +101,7 @@ Recommended Markdown form:
 ```markdown
 ### Device configuration
 
-![ZKTeco device configuration](pathname:///odoo/18/de_zkteco_attend/screenshots/1.png)
+![ZKTeco device configuration](pathname:///odoo/18/integrations/zkteco_attend/screenshots/1.png)
 
 _Device configuration form in Odoo._
 ```

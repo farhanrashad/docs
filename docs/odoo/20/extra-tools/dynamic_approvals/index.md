@@ -6,7 +6,7 @@ sidebar_label: "Dynamic Approvals"
 
 # Dynamic Approvals
 
-![Dynamic Approvals banner](pathname:///odoo/20/dynamic_approvals/screenshots/banner.gif)
+![Dynamic Approvals banner](pathname:///odoo/20/extra-tools/dynamic_approvals/screenshots/banner.gif)
 
 *Multi-level, org-chart-driven approval workflows for any Odoo 20 document — no code changes.*
 
@@ -58,7 +58,7 @@ Go to **Approvals ‣ Configuration ‣ Approval Rules** and create a rule:
 3. Optionally set a **Condition Domain** so the rule applies only to some records — the filter builder uses the same familiar interface as Odoo list filters, and a plain-language summary shows who/what it covers.
 4. Open the **Approval Steps** tab to design the hierarchy.
 
-![Approval rule with org chart](pathname:///odoo/20/dynamic_approvals/screenshots/screenshot_1_rule_org_chart.png)
+![Approval rule with org chart](pathname:///odoo/20/extra-tools/dynamic_approvals/screenshots/screenshot_1_rule_org_chart.png)
 
 *An approval rule showing its multi-level org-chart hierarchy of approvers.*
 
@@ -71,7 +71,7 @@ Click **Add Approver** to open the level builder:
 3. Pick **Any / All** for the level and whether the requester may approve their own request.
 4. Reorder levels by dragging, or use move up/move down.
 
-![Step rule dialog](pathname:///odoo/20/dynamic_approvals/screenshots/screenshot_2_step_rule_dialog.png)
+![Step rule dialog](pathname:///odoo/20/extra-tools/dynamic_approvals/screenshots/screenshot_2_step_rule_dialog.png)
 
 *Editing one approval level: approvers, per-user amount rules, and the level condition.*
 
@@ -83,11 +83,11 @@ Rules are applied in order — the first rule whose condition matches the record
 
 A user opens a purchase order and clicks **Confirm** as always. Because the action needs approval, the confirm doesn't execute — instead the workflow popup opens showing the approval chain, who has already signed, and whose turn it is now. The document is automatically registered as an approval request.
 
-![Header avatar and blocked button](pathname:///odoo/20/dynamic_approvals/screenshots/screenshot_3_header_avatar_and_intercept.png)
+![Header avatar and blocked button](pathname:///odoo/20/extra-tools/dynamic_approvals/screenshots/screenshot_3_header_avatar_and_intercept.png)
 
 *The form header shows the current approver's avatar; clicking the protected button opens the workflow instead of executing it.*
 
-![Workflow popup and strict lock](pathname:///odoo/20/dynamic_approvals/screenshots/screenshot_4_workflow_popup_and_strict_lock.png)
+![Workflow popup and strict lock](pathname:///odoo/20/extra-tools/dynamic_approvals/screenshots/screenshot_4_workflow_popup_and_strict_lock.png)
 
 *The workflow dialog: progress bar, org chart, and the notice shown to anyone who is not the assigned approver.*
 
@@ -100,7 +100,7 @@ The assigned approver gets a to-do activity and sees their avatar highlighted in
 - Rejecting at the **first level** rejects the whole request. The requester sees the reason, can fix the document and click **Resubmit** to run the chain again.
 - Rejecting at a **later level** sends the request **back to the previous approver** for correction — earlier approvals are cleared only for the affected step, and everyone follows the story through the chatter notes.
 
-![Backward rejection and chatter](pathname:///odoo/20/dynamic_approvals/screenshots/screenshot_5_backward_rejection_and_chatter.png)
+![Backward rejection and chatter](pathname:///odoo/20/extra-tools/dynamic_approvals/screenshots/screenshot_5_backward_rejection_and_chatter.png)
 
 *A mid-chain send-back: the previous approver is asked to correct, with full history in the chatter.*
 
@@ -109,25 +109,25 @@ The assigned approver gets a to-do activity and sees their avatar highlighted in
 - **Approvals ‣ My Approvals** — only the requests waiting for *your* decision. Clicking a row opens the underlying document straight away, so you can review it in context.
 - **Approvals ‣ All Requests** — every request with its state (Pending, Approved, Rejected, Cancelled) and requester.
 
-![My Approvals direct open](pathname:///odoo/20/dynamic_approvals/screenshots/screenshot_6_my_approvals_direct_open.png)
+![My Approvals direct open](pathname:///odoo/20/extra-tools/dynamic_approvals/screenshots/screenshot_6_my_approvals_direct_open.png)
 
 *My Approvals list — one click jumps to the document awaiting your decision.*
 
 ## Watch it in action
 
-![Demo: org-chart rule builder](pathname:///odoo/20/dynamic_approvals/screenshots/promo_1_org_chart_rule_builder.gif)
+![Demo: org-chart rule builder](pathname:///odoo/20/extra-tools/dynamic_approvals/screenshots/promo_1_org_chart_rule_builder.gif)
 
 *Building the approval hierarchy and amount tiers in the rule designer.*
 
-![Demo: multi-level approval and auto-confirm](pathname:///odoo/20/dynamic_approvals/screenshots/promo_2_multi_step_approval_flow.gif)
+![Demo: multi-level approval and auto-confirm](pathname:///odoo/20/extra-tools/dynamic_approvals/screenshots/promo_2_multi_step_approval_flow.gif)
 
 *A purchase order moving through several approval levels, then confirming itself.*
 
-![Demo: backward rejection flow](pathname:///odoo/20/dynamic_approvals/screenshots/promo_3_backward_rejection_flow.gif)
+![Demo: backward rejection flow](pathname:///odoo/20/extra-tools/dynamic_approvals/screenshots/promo_3_backward_rejection_flow.gif)
 
 *Level 2 sending the request back to Level 1 for correction.*
 
-![Demo: direct document open](pathname:///odoo/20/dynamic_approvals/screenshots/promo_4_direct_list_to_document.gif)
+![Demo: direct document open](pathname:///odoo/20/extra-tools/dynamic_approvals/screenshots/promo_4_direct_list_to_document.gif)
 
 *Opening the document directly from the My Approvals list.*
 

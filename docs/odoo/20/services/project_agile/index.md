@@ -6,7 +6,7 @@ sidebar_label: "Sprints"
 
 # Sprints — Agile Project Management
 
-![Sprints banner](pathname:///odoo/20/project_agile/screenshots/banner.png)
+![Sprints banner](pathname:///odoo/20/services/project_agile/screenshots/banner.png)
 
 *A standalone agile workspace for Odoo 20 — spaces, boards, sprints, backlog, gantt, roadmap, workload, meetings and documents in one app.*
 
@@ -57,7 +57,7 @@ Go to **Sprints ‣ Configuration ‣ Workspaces** to create a **Space** (you ca
 
 Then switch workspaces from the sidebar tree in the dashboard:
 
-![Workspace switcher](pathname:///odoo/20/project_agile/screenshots/screen_02_workspace_switcher.png)
+![Workspace switcher](pathname:///odoo/20/services/project_agile/screenshots/screen_02_workspace_switcher.png)
 
 *The sidebar tree: spaces, folders and projects with open-issue counts.*
 
@@ -71,7 +71,7 @@ To make a project agile, open the project's settings and set its methodology to 
 4. Watch progress on the sprint form — done issues, committed vs completed points, and a progress bar.
 5. Press **Complete Sprint** when the time is up. If issues remain open, the wizard asks whether they go back to the backlog, into another sprint, or into a brand-new one — the project's default choice is pre-selected.
 
-![Backlog](pathname:///odoo/20/project_agile/screenshots/screen_09_issues_backlog.png)
+![Backlog](pathname:///odoo/20/services/project_agile/screenshots/screen_09_issues_backlog.png)
 
 *Issues and backlog list with sprints, story points and drag-and-drop planning.*
 
@@ -83,11 +83,11 @@ Open **Sprints ‣ Dashboard** to enter the Sprint Hub. The tabs across the top 
 
 KPI cards for work Completed, Updated, Created and Due Soon — click any card to open the matching issue list. A donut shows status distribution, with priority and type breakdowns and a live team activity feed.
 
-![Summary KPIs](pathname:///odoo/20/project_agile/screenshots/screen_01_summary_kpis.png)
+![Summary KPIs](pathname:///odoo/20/services/project_agile/screenshots/screen_01_summary_kpis.png)
 
 *The Summary tab: KPI cards and status donut.*
 
-![KPI drawer](pathname:///odoo/20/project_agile/screenshots/screen_04_kpi_drawer.png)
+![KPI drawer](pathname:///odoo/20/services/project_agile/screenshots/screen_04_kpi_drawer.png)
 
 *Clicking a KPI opens a drawer listing exactly those issues.*
 
@@ -95,7 +95,7 @@ KPI cards for work Completed, Updated, Created and Due Soon — click any card t
 
 Your sprint work as a Kanban or list board, with drag-and-drop between columns, priority stars on cards, swimlanes and WIP limits.
 
-![Kanban board](pathname:///odoo/20/project_agile/screenshots/screen_07_kanban_board.png)
+![Kanban board](pathname:///odoo/20/services/project_agile/screenshots/screen_07_kanban_board.png)
 
 *A sprint board with cards, priority stars and status columns.*
 
@@ -105,13 +105,13 @@ The searchable, filterable list of everything — filter by type, epic, sprint o
 
 ### Gantt and Roadmap
 
-![Gantt timeline](pathname:///odoo/20/project_agile/screenshots/screen_15_gantt_timeline.png)
+![Gantt timeline](pathname:///odoo/20/services/project_agile/screenshots/screen_15_gantt_timeline.png)
 
 *Gantt timeline of scheduled issues.*
 
 ### Workload
 
-![Team workload](pathname:///odoo/20/project_agile/screenshots/screen_16_team_workload.png)
+![Team workload](pathname:///odoo/20/services/project_agile/screenshots/screen_16_team_workload.png)
 
 *Weekly workload grid per person.*
 
@@ -123,11 +123,11 @@ All messages across your issues, meetings and documents in one mail-like view (f
 
 Press the global **+ Create** button for the quick-create dialog — pick project, type, epic, sprint, priority and dates without leaving the board.
 
-![Quick create](pathname:///odoo/20/project_agile/screenshots/screen_05_quick_create.png)
+![Quick create](pathname:///odoo/20/services/project_agile/screenshots/screen_05_quick_create.png)
 
 *The quick-create issue dialog.*
 
-![Issue types](pathname:///odoo/20/project_agile/screenshots/screen_06_issue_types.png)
+![Issue types](pathname:///odoo/20/services/project_agile/screenshots/screen_06_issue_types.png)
 
 *Issue types configuration — icons, colours and levels (epic, standard, sub-task).*
 
@@ -135,7 +135,7 @@ Press the global **+ Create** button for the quick-create dialog — pick projec
 
 Click any card to open the issue popup; the discussion panel sits alongside it, and epic parents show their child issues as a stat button.
 
-![Task popup](pathname:///odoo/20/project_agile/screenshots/screen_12_task_popup.png)
+![Task popup](pathname:///odoo/20/services/project_agile/screenshots/screen_12_task_popup.png)
 
 *Issue popup with the side discussion panel.*
 
@@ -148,11 +148,11 @@ Click any card to open the issue popup; the discussion panel sits alongside it, 
 - **Record the meeting in the browser** (audio or screen) — the recording tab appears only after you note participants' consent; recordings attach to the meeting alongside uploaded files or external links.
 - Start a meeting instantly from the dashboard header or an issue form — attendees are filled from the issue's assignees.
 
-![Meeting room](pathname:///odoo/20/project_agile/screenshots/screen_17_meetings_room.png)
+![Meeting room](pathname:///odoo/20/services/project_agile/screenshots/screen_17_meetings_room.png)
 
 *The meeting room: agenda, minutes, action items and recordings.*
 
-![Meeting actions](pathname:///odoo/20/project_agile/screenshots/screen_18_meeting_actions.png)
+![Meeting actions](pathname:///odoo/20/services/project_agile/screenshots/screen_18_meeting_actions.png)
 
 *Action items inside a meeting, ready to convert into issues.*
 
@@ -167,81 +167,81 @@ Click any card to open the issue popup; the discussion panel sits alongside it, 
 
 These captures from the module's showcase cover the same features in more detail:
 
-![Board overview](pathname:///odoo/20/project_agile/screenshots/screen_03_board.png)
+![Board overview](pathname:///odoo/20/services/project_agile/screenshots/screen_03_board.png)
 
 *The board tab.*
 
-![Status donut](pathname:///odoo/20/project_agile/screenshots/screen_03_status_donut.png)
+![Status donut](pathname:///odoo/20/services/project_agile/screenshots/screen_03_status_donut.png)
 
 *Status donut on the summary page.*
 
-![Backlog section](pathname:///odoo/20/project_agile/screenshots/screen_04_backlog.png)
+![Backlog section](pathname:///odoo/20/services/project_agile/screenshots/screen_04_backlog.png)
 
 *Backlog section with unscheduled issues.*
 
-![Summary view](pathname:///odoo/20/project_agile/screenshots/screen_01_summary.png)
+![Summary view](pathname:///odoo/20/services/project_agile/screenshots/screen_01_summary.png)
 
 *Summary dashboard overview.*
 
-![Quick create (alternate)](pathname:///odoo/20/project_agile/screenshots/screen_02_quick_create.png)
+![Quick create (alternate)](pathname:///odoo/20/services/project_agile/screenshots/screen_02_quick_create.png)
 
 *Quick create in context.*
 
-![Gantt and workload](pathname:///odoo/20/project_agile/screenshots/screen_05_gantt_workload.png)
+![Gantt and workload](pathname:///odoo/20/services/project_agile/screenshots/screen_05_gantt_workload.png)
 
 *Gantt and workload views side by side.*
 
-![Meetings list](pathname:///odoo/20/project_agile/screenshots/screen_06_meetings.png)
+![Meetings list](pathname:///odoo/20/services/project_agile/screenshots/screen_06_meetings.png)
 
 *Meetings list view.*
 
-![Board configuration](pathname:///odoo/20/project_agile/screenshots/screen_08_board_config.png)
+![Board configuration](pathname:///odoo/20/services/project_agile/screenshots/screen_08_board_config.png)
 
 *Configuring a saved board: grouping, swimlanes, WIP limits, extra filters.*
 
-![Search filters](pathname:///odoo/20/project_agile/screenshots/screen_10_search_filters.png)
+![Search filters](pathname:///odoo/20/services/project_agile/screenshots/screen_10_search_filters.png)
 
 *Search and filter presets for issues.*
 
-![Priority stars](pathname:///odoo/20/project_agile/screenshots/screen_11_priority_stars.png)
+![Priority stars](pathname:///odoo/20/services/project_agile/screenshots/screen_11_priority_stars.png)
 
 *Priority control on issue cards.*
 
-![Start meeting from issue](pathname:///odoo/20/project_agile/screenshots/screen_13_task_meeting.png)
+![Start meeting from issue](pathname:///odoo/20/services/project_agile/screenshots/screen_13_task_meeting.png)
 
 *Starting a meeting directly from an issue.*
 
-![Issue chatter](pathname:///odoo/20/project_agile/screenshots/screen_14_task_chatter.png)
+![Issue chatter](pathname:///odoo/20/services/project_agile/screenshots/screen_14_task_chatter.png)
 
 *Discussion panel on an issue.*
 
-![Searchable assignee](pathname:///odoo/20/project_agile/screenshots/screen_19_searchable_assignee.png)
+![Searchable assignee](pathname:///odoo/20/services/project_agile/screenshots/screen_19_searchable_assignee.png)
 
 *Assigning people with the searchable picker.*
 
-![All in one](pathname:///odoo/20/project_agile/screenshots/screen_20_all_in_one.png)
+![All in one](pathname:///odoo/20/services/project_agile/screenshots/screen_20_all_in_one.png)
 
 *The hub at a glance.*
 
 ## Watch it in action
 
-![Demo: overview and planning](pathname:///odoo/20/project_agile/screenshots/pitch_01_overview_planning.gif)
+![Demo: overview and planning](pathname:///odoo/20/services/project_agile/screenshots/pitch_01_overview_planning.gif)
 
 *Summary KPIs, drill-down and quick planning.*
 
-![Demo: execution boards](pathname:///odoo/20/project_agile/screenshots/pitch_02_execution_boards.gif)
+![Demo: execution boards](pathname:///odoo/20/services/project_agile/screenshots/pitch_02_execution_boards.gif)
 
 *Boards, backlog and issue popups during execution.*
 
-![Demo: timeline and meetings](pathname:///odoo/20/project_agile/screenshots/pitch_03_timeline_meetings.gif)
+![Demo: timeline and meetings](pathname:///odoo/20/services/project_agile/screenshots/pitch_03_timeline_meetings.gif)
 
 *Gantt, workload and the meeting room.*
 
-![Demo: collaboration](pathname:///odoo/20/project_agile/screenshots/pitch_collaboration.gif)
+![Demo: collaboration](pathname:///odoo/20/services/project_agile/screenshots/pitch_collaboration.gif)
 
 *Inbox, mentions and activities.*
 
-![Demo: workflow](pathname:///odoo/20/project_agile/screenshots/pitch_workflow.gif)
+![Demo: workflow](pathname:///odoo/20/services/project_agile/screenshots/pitch_workflow.gif)
 
 *The end-to-end sprint workflow.*
 
